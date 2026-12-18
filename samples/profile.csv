@@ -1,0 +1,12 @@
+key,value
+companyName,Demo IT Services
+companyDescription,"IT-компанія: розробка та підтримка ПЗ, вебсайти, ліцензії Microsoft, 15 інженерів, досвід держзамовлень. Не надає: доступ до Інтернету, послуги зв'язку, хмарний хостинг, постачання обладнання."
+cpvPrefixes,"7221, 7222, 7225, 7226, 72413, 48"
+keywords,"програмне забезпечення, вебсайт, ліцензі"
+excludeKeywords,"доступу до мережі Інтернет, доступ до мережі Інтернет, послуги провайдера"
+regions,
+minBudget,50000
+maxBudget,5000000
+minDaysToDeadline,5
+scoreThreshold,60
+maxAnalysesPerRun,3
