@@ -1,0 +1,84 @@
+{
+  "name": "Tender Radar Error Handler",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "d2441a73-e0a7-4111-bdab-b2f35c9b84d6",
+      "name": "Error Trigger"
+    },
+    {
+      "parameters": {
+        "chatId": "YOUR_TELEGRAM_CHAT_ID",
+        "text": "=⚠️ Tender Radar: помилка\nWorkflow: {{ $json.workflow.name }}\nНода: {{ $json.execution.lastNodeExecuted }}\nПомилка: {{ $json.execution.error.message }}\n{{ $json.execution.url }}",
+        "additionalFields": {
+          "appendAttribution": false
+        }
+      },
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        224,
+        0
+      ],
+      "id": "28d5dd1a-00b7-4931-934f-93dd8cd5f4e9",
+      "name": "Send a text message",
+      "webhookId": "50a86e65-4588-4cde-8583-deb779fd8d2c",
+      "credentials": {
+        "telegramApi": {
+          "id": "J3TK3olmg2PsnlT5",
+          "name": "Tender Radar Bot"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "content": "##  error-handler\n\n",
+        "height": 80,
+        "width": 230
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        48,
+        -128
+      ],
+      "id": "73e21a82-90a9-4380-8311-0791f6a5da88",
+      "name": "Sticky Note1"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Error Trigger": {
+      "main": [
+        [
+          {
+            "node": "Send a text message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "timeSavedMode": "fixed",
+    "callerPolicy": "workflowsFromSameOwner",
+    "availableInMCP": false
+  },
+  "versionId": "37f5914f-303d-4a21-a02b-d7d696c95300",
+  "meta": {
+    "templateCredsSetupCompleted": true
+  },
+  "nodeGroups": [],
+  "id": "UdqurFQWZefWHTXx",
+  "tags": []
+}
