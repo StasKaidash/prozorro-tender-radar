@@ -1,0 +1,15 @@
+# Secrets: never commit
+.env
+.env.*
+client_secret*.json
+*credentials*.json
+
+# Raw n8n exports before sanitizing (commit only files in workflow/)
+*.raw.json
+
+# OS and editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
